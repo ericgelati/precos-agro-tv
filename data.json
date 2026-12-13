@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-12T23:56:04.551984+00:00",
-  "generated_at_br": "12/12/2026 20:56:04",
+  "generated_at_utc": "2026-12-13T12:16:51.674138+00:00",
+  "generated_at_br": "13/12/2026 09:16:51",
   "usdbrl": {
     "bid": 5.7445,
     "pct_change": -0.58,
     "stale": false,
-    "updated_at_utc": "2026-12-12T23:56:04.551984+00:00",
-    "updated_at_br": "12/12/2026 20:56:04"
+    "updated_at_utc": "2026-12-13T12:16:51.674138+00:00",
+    "updated_at_br": "13/12/2026 09:16:51"
   },
   "soybean": {
     "price_usd_bushel": 12.6425,
@@ -14,8 +14,8 @@
     "symbol": "ZS=F (CBOT)",
     "price_brl_saca_est": 160.11,
     "stale": false,
-    "updated_at_utc": "2026-12-12T23:56:04.551984+00:00",
-    "updated_at_br": "12/12/2026 20:56:04"
+    "updated_at_utc": "2026-12-13T12:16:51.674138+00:00",
+    "updated_at_br": "13/12/2026 09:16:51"
   },
   "corn": {
     "price_usd_bushel": 4.44,
@@ -23,8 +23,8 @@
     "symbol": "ZC=F (CBOT)",
     "price_brl_saca_est": 60.25,
     "stale": false,
-    "updated_at_utc": "2026-12-12T23:56:04.551984+00:00",
-    "updated_at_br": "12/12/2026 20:56:04"
+    "updated_at_utc": "2026-12-13T12:16:51.674138+00:00",
+    "updated_at_br": "13/12/2026 09:16:51"
   },
   "errors": []
 }
